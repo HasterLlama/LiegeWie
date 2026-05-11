@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LiegeWie.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label Text="Ileż ty jechoć?" FontSize="26" HorizontalOptions="Center"/>
+            <Entry x:Name="kmentry"/>
+            
+            <Label Text="Ileż ty paliwo mieć" FontSize="26" HorizontalOptions="Center"/>
+            <Entry x:Name="ileentry"/>
+
+            <Label Text="Ileż ty paliwa jeż w litra" FontSize="26" HorizontalOptions="Center"/>
+            <Entry x:Name="lentry"/>
+                
+            <Label Text="Ileż paliwa kosztuje by jeżć" FontSize="26" HorizontalOptions="Center"/>
+            <Entry x:Name="koztentry"/>
+                
+            <Button Text="oblidz" Clicked="Oblicz"/>
+            <Label Text="Spalanie na 100km: " x:Name="spalanielabel" HorizontalOptions="Center"/>
+            <Label Text="Koszt podrurzy: " x:Name="podruzlabel" HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
